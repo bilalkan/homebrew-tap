@@ -1,6 +1,6 @@
 cask "pusu" do
-  version "1.0.10"
-  sha256 "e967e1a9ee3fd8d240f5ae76108aa2b7167b748d7155597cdd61d4ad6989124a"
+  version "1.0.11"
+  sha256 "c68789e5f0d4cc60c937bbaa13a72ed0f8fadca6cbbc8c4a9ade18e60b7f6f1c"
 
   url "https://github.com/bilalkan/pusu/releases/download/v#{version}/Pusu-#{version}.zip"
   name "Pusu"
